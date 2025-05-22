@@ -21,6 +21,9 @@ Quy tắc đánh màu cấp độ sóng:
 7. Tím
 8. Xanh nhạt
 
+ĐK để phân cấp sóng là gì?
+
+
 Thực hành:
 - Chứng: VNINDEX
 - FX: BTC, XAUUSD, EURUSD
@@ -32,3 +35,18 @@ Thực hành:
 ***
 ---> Chọn sóng sẽ là ở đỉnh #1, từ #1 sẽ bao gồm cả con sóng #2
 ***
+
+Quá trình xác định sóng:
+- Đầu vào: khung 5m - sóng lớn nhất trước đó kế thừa từ khung 30m là màu xanh đậm
+![image](https://github.com/user-attachments/assets/d0e17c76-3321-4c16-a6d0-e1ba6a047975)
+Trong con sóng nhỏ từ $1 đến #2 có con sóng đỏ
+![image](https://github.com/user-attachments/assets/30aa85e8-1d49-42ed-b6d9-b6abe5f7789d)
+Từ #1 tới $2 có con sóng tím -> tuy nhiên sẽ không có giá trị vì đỉnh 1 đóng nến không vượt qua đỉnh trước đó
+![image](https://github.com/user-attachments/assets/d325e5f4-1114-461b-94e1-5c749a63a48f)
+Đi sâu vào sóng tím (xuống khung 1m)
+![image](https://github.com/user-attachments/assets/0ed61e08-654c-4e36-834d-36089580153a)
+Vì đáy tại $2 có cây nến đóng dưới đáy $1 nên sóng sẽ nâng lên 1 cấp thành xanh nhạt
+![image](https://github.com/user-attachments/assets/abb59f8e-97c5-4562-9930-3545b21efc9c)
+Từ #2 đến $2 có đỉnh 1 thụt râu -> tạm thời trên khung này sóng không có giá trị
+![image](https://github.com/user-attachments/assets/e7c4bc4b-1180-4086-9734-dd4cfda47e61)
+

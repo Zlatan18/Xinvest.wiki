@@ -19,4 +19,6 @@ Thực hành:
 ## Tại sao lại là chọn sóng ở đỉnh #1 thay vì đỉnh #2:
 * Tại đỉnh #2 cao hơn #1 tuy nhiên cây nến đóng lại là thụt râu --> Tạm thời sẽ không có giá trị
 * Tại đáy #2 cao hơn #1 --> Đáy #1 có giá trị hơn đáy #2
+***
 ---> Chọn sóng sẽ là ở đỉnh #1, từ #1 sẽ bao gồm cả con sóng #2
+***

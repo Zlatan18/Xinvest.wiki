@@ -11,6 +11,15 @@ Tip bổ trợ để đánh sóng:
 1. Áng mắt thường
 2. Phải tính theo đóng nến
 
+Quy tắc đánh màu cấp độ sóng:
+1. Xanh đậm
+2. Xanh lá
+3. Đỏ
+4. Tím
+5. Xanh nhạt
+6. Đỏ
+7. Tím
+8. Xanh nhạt
 Thực hành:
 - Chứng: VNINDEX
 - FX: BTC, XAUUSD, EURUSD

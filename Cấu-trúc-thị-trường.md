@@ -47,6 +47,6 @@ Từ #1 tới $2 có con sóng tím -> tuy nhiên sẽ không có giá trị vì
 ![image](https://github.com/user-attachments/assets/0ed61e08-654c-4e36-834d-36089580153a)
 Vì đáy tại $2 có cây nến đóng dưới đáy $1 nên sóng sẽ nâng lên 1 cấp thành xanh nhạt
 ![image](https://github.com/user-attachments/assets/abb59f8e-97c5-4562-9930-3545b21efc9c)
-Từ #2 đến $2 có đỉnh 1 thụt râu -> tạm thời trên khung này sóng không có giá trị
+Từ #2 đến $2 có đỉnh 1 thụt râu -> tạm thời trên khung này sóng xanh nhạt không có giá trị
 ![image](https://github.com/user-attachments/assets/e7c4bc4b-1180-4086-9734-dd4cfda47e61)
 

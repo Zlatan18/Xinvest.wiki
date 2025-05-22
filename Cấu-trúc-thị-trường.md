@@ -20,6 +20,7 @@ Quy tắc đánh màu cấp độ sóng:
 6. Đỏ
 7. Tím
 8. Xanh nhạt
+
 Thực hành:
 - Chứng: VNINDEX
 - FX: BTC, XAUUSD, EURUSD

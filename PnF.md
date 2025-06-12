@@ -4,3 +4,6 @@ Các lỗi thường gặp
 
 Lý do vào lệnh: PnF trendline + triple top
 Lệnh còn sai sót khi: giá chưa vượt qua điểm phá vỡ
+
+![image](https://github.com/user-attachments/assets/ee0f1629-e560-4019-8ca9-ec569a13bb3d)
+Hướng hành động thế nào trong trường hợp cả 2 đầu đều xuất hiện bẫy?

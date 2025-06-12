@@ -11,5 +11,7 @@ Giá sau đó chạy thế nào?
 ![image](https://github.com/user-attachments/assets/abb91f90-0f27-43ca-92b9-77f6b92bb149)
 Giá sau đó chạy thế nào?
 
-![image](https://github.com/user-attachments/assets/af730f59-075f-4e80-b17e-b2ff000d278c)
+![image](https://github.com/user-attachments/assets/af730f59-075f-4e80-b17e-b2ff000d278c)-->
+![image](https://github.com/user-attachments/assets/0c1390a7-a40c-44af-b756-eeab280f068a)
+
 Giá vượt qua 1, giá sau đó chạy thế nào?

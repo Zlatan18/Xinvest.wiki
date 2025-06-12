@@ -3,10 +3,10 @@
 Hướng hành động thế nào trong trường hợp cả 2 đầu đều xuất hiện bẫy?
 
 ![image](https://github.com/user-attachments/assets/bd8d933c-65fa-402a-ae46-c38b753dddb8)
-Hướng hành động là gì?
+Giá sau đó chạy thế nào?
 
 ![image](https://github.com/user-attachments/assets/f77e810a-1335-4fad-baad-ea02595e3896)
-Hướng hành động là gì?
+Giá sau đó chạy thế nào?
 
 ![image](https://github.com/user-attachments/assets/abb91f90-0f27-43ca-92b9-77f6b92bb149)
-Hướng hành động là gì?
+Giá sau đó chạy thế nào?
